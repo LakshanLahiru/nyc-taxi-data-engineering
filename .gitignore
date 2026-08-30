@@ -21,11 +21,8 @@ htmlcov/
 .mypy_cache/
 .ruff_cache/
 
-# Large Datasets & Parquet / CSV Downloads
-data/*.parquet
-*.parquet
-*.csv
-!resources/taxi_zone_lookup.csv
+
+
 
 # Output logs & temp runtime files
 *.log
