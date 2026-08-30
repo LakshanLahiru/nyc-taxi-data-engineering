@@ -1,0 +1,42 @@
+# Environments & Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Temporary Scratch & Instruction Files
+scratch/
+instructions/
+
+# Python Bytecode & Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Large Datasets & Parquet / CSV Downloads
+data/*.parquet
+*.parquet
+*.csv
+!resources/taxi_zone_lookup.csv
+
+# Output logs & temp runtime files
+*.log
+pipeline_execution.log
+
+# Environment & Secret Files
+.env
+.env.local
+
+# IDE & OS System Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
